@@ -1,0 +1,27 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+
+# build and test output
+/build
+/coverage
+*.tsbuildinfo
+
+# env files
+.env*
+!.env.example
+
+# logs
+npm-debug.log*
+
+# os / editor
+.DS_Store
+.idea
+.vscode
+
+# claude
+.claude/settings.local.json
